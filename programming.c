@@ -1,4 +1,4 @@
-// code to find whether a students passes or fails the examination
+// code to find whether a students passes or fails the exam
 
 #include <stdio.h>
 int main(){
