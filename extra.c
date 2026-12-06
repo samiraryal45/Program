@@ -94,3 +94,48 @@ int main(){
     printf("the sum of the numbers from 1 to 100 is %d\n",sum);
     return 0;
 }
+#include<stdio.h>
+int main(){
+    int number=1;
+    while(number<=50){
+        if(number%2==0){
+          printf("%d\n",number);
+        }
+        number++;
+    }
+}
+#include<stdio.h>
+int main(){
+    int number=1;
+    do{
+        printf("%d\n",number);
+        number++;
+    }while(number<=10);
+    return 0;
+}
+#include<stdio.h>
+int main(){
+    int number;
+    printf("enter the number which you want the multiplication table of:\n");
+    scanf("%d",&number);
+    for(int i = 1;i<=10;i++){
+        printf("%d * %d = %d \n",number,i,number*i);
+    }
+    return 0;
+}
+#include<stdio.h>
+int main(){
+    int rows;
+    printf("enter how many number of rows do you want\n");
+    scanf("%d",&rows);
+
+    for(int i =0; i<rows;i++){
+        for(int k =0 ;k<rows-i-1;k++){
+            printf(" ");
+        }
+        for(int j = 0 ;j<2*i+1;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
+}
