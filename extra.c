@@ -140,3 +140,65 @@ int main(){
         printf("\n");
     }
 }
+
+#include <stdio.h>
+void square(int n){
+    printf("Square = %d\n",n*n);
+}
+int main(){
+    int number;
+    printf("enter a number which you want the square of\n");
+    scanf("%d",&number);
+    square(number);
+    return 0;
+}
+#include <stdio.h>
+
+int square(int n) {
+  return n*n;
+}
+
+int main() {
+    int number, result;
+
+    printf("Enter a number: ");
+    scanf("%d", &number);
+
+    result = square(number);
+
+    printf("Square = %d", result);
+
+    return 0;
+}
+#include <stdio.h>
+int maximum(int a,int b){
+    int max;
+    if(a>b){
+        max = a;
+    }
+    else{
+        max = b;
+    }
+    return max;
+}
+int main(){
+    int a,b;
+    printf("enter two numbers to find out the greater one\n");
+    scanf("%d%d",&a,&b);
+    int result = maximum(a,b);
+    printf("The greater number is %d\n",result);
+    return 0;
+}
+#include <stdio.h>
+int main(){
+    table();
+    return 0;
+}
+ void table(){
+    int number;
+    printf("enter a number which you want the multiplication table of\n");
+    scanf("%d",&number);
+    for(int i = 1;i<=10;i++){
+        printf("%d*%d=%d\n",number,i,number*i);
+    }
+ }
