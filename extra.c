@@ -202,3 +202,17 @@ int main(){
         printf("%d*%d=%d\n",number,i,number*i);
     }
  }
+ #include<stdio.h>
+int square(){
+    int number;
+    printf("enter a number to find its square\n");
+    scanf("%d",&number);
+    int square=number*number;
+    return square;
+    
+}
+int main(){
+   int result= square();
+   printf("square = %d\n",result);
+   return 0;
+}
