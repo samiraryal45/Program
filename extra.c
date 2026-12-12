@@ -231,3 +231,31 @@ int main(){
     printf("largest=%d\n",result);
     return 0;
 }
+#include<stdio.h>
+float add(float a ,float b){
+    return a+b;
+}
+float substraction(float a ,float b){
+    return a-b;
+}
+float multiply(float a,float b){
+    return a*b;
+}
+float division(float a ,float b){
+    return a/b;
+}
+int main(){
+    float a,b;
+    printf("enter two numbers to perfom different operations\n");
+    scanf("%f%f",&a,&b);
+    printf("%.2f + %.2f = %.2f\n",a,b,add(a,b));
+    printf("%.2f - %.2f = %.2f\n",a,b,substraction(a,b));
+    printf("%.2f * %.2f = %.2f\n",a,b,multiply(a,b));
+  if(b != 0){
+    printf("%.2f / %.2f = %.2f\n",a,b,division(a,b));
+}
+else{
+    printf("Division by zero is not allowed.\n");
+}
+  return 0;
+}
