@@ -279,3 +279,26 @@ int main(){
     }
     printf("reversed:%s\n",s);
 }
+#include<stdio.h>
+int main(){
+    char s[100];
+    int length=0;
+    printf("enter a string\n");
+    scanf("%99s",s);
+    while(s[length] !='\0' && s[length] != '\n'){
+        length++;
+    }
+    int left=0;
+    int right = length-1;
+    while(left<right){
+     if(s[left]==s[right]){
+        printf("palindrome\n");
+     }
+     else{
+        printf("not a palindrome number");
+     }
+        left++;
+        right--;
+    }
+    // printf("reversed:%s\n",s);
+}
