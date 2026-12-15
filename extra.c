@@ -302,3 +302,50 @@ int main(){
     }
     // printf("reversed:%s\n",s);
 }
+
+#include<stdio.h>
+int  main(){
+    int a=25;
+    int *b=&a;
+    printf("%d\n",a);
+    printf("%d\n",*b);
+   *b=10;
+    printf("%d\n",b);
+    return 0;
+}
+void swap(int *x,int *y){
+    int temp = *x;
+       *x = *y;
+       *y= temp;
+}
+int main(){
+    int a,b;
+    printf("enter the values of a and b\n");
+    scanf("%d%d",&a,&b);
+    printf("Before swapping a=%d   b=%d\n",a,b);
+    swap(&a,&b);
+    printf("After swapping a=%d   b=%d\n",a,b);
+
+}
+    
+#include <stdio.h>
+
+void minmax(int n[],int x,int *min,int *max){
+     *min=n[0];
+     *max=n[0];
+    for(int i =0;i<x;i++){
+        if(n[i]<*min){
+            *min = n[i];
+        }
+        if(n[i]>*max){
+            *max=n[i];
+        }
+    }
+}
+int main(){
+    int n[5]={-6,2,3,4,10};
+    int min,max;
+    minmax(n,5,&min,&max);
+    printf("lowest number=%d and highest number = %d\n",min,max);
+    return 0;
+}
