@@ -349,3 +349,21 @@ int main(){
     printf("lowest number=%d and highest number = %d\n",min,max);
     return 0;
 }
+#include <stdio.h>
+
+typedef struct {
+    int x;
+    int y;
+} Point;
+
+int main() {
+    Point p1 = {1, 2};
+    Point p2={4,6};
+    printf("(%d,%d)and(%d,%d)\n",p1.x,p1.y,p2.x,p2.y);
+
+    // your code: set p2.x to 4 and p2.y to 6
+
+    // your code: print both points like (1, 2) and (4, 6)
+
+    return 0;
+}
