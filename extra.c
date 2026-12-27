@@ -406,4 +406,9 @@ int main(){
 
 
 
+#include<stdio.h>
+int main(){
+   char c = 'm';
+   printf("%i\n",c);
+}
 
