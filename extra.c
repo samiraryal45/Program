@@ -367,3 +367,43 @@ int main() {
 
     return 0;
 }
+#include<stdio.h>
+int main(){
+ char s[100];
+ int  count=0,i=0;
+    printf("enter a string\n");
+    scanf("%[^\n]",s);
+    while(s[i] !='\0'){
+    if(s[i] =='a'||s[i] =='e'||s[i] =='i'||s[i] =='o'||s[i] =='u'){
+        count++;
+    }
+    i++;
+}
+    printf("the count of vowel letters is %d\n",count);
+    printf("%s\n",s);
+    
+}
+#include<stdio.h>
+int main(){
+    char a[100];
+    int count = 0,i=0;
+     printf("enter a string\n");
+     scanf("%99s",&a);
+     while(a[i]!='\0'){
+        count++;
+        i++;
+     }
+     printf("no of letter is %d\n",count);
+     if(i%2==0){
+        printf("even\n");
+     }
+     else{
+        printf("odd\n");
+
+     }
+     printf("%s\n",a);
+}
+
+
+
+
